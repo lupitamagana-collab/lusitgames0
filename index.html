@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lusit Games | Tu Tienda de Juegos de Mesa</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">LUSIT <span>GAMES</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#semana">Especial</a></li>
+        </ul>
+        <button id="theme-toggle" class="btn-theme">Modo Oscuro</button>
+    </nav>
+
+    <div id="confetti-container"></div>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Bienvenido a Lusit Games</h1>
+            <p>La mejor selección de juegos de mesa en tonalidades épicas.</p>
+            <img src="img/cucei.png" alt="Imagen principal" class="hero-img jump-animation">
+        </div>
+    </header>
+
+    <main>
+        <section id="catalogo">
+            <h2 class="section-title">Nuestros Destacados</h2>
+            <div class="card-grid">
+                
+                <article class="card">
+                    <div class="img-wrapper">
+                        <img src="img/cucei.png" alt="Estrategia" class="jump-animation">
+                    </div>
+                    <div class="card-body">
+                        <h3>Juegos de Estrategia</h3>
+                        <p>Domina el tablero con los mejores títulos de gestión y táctica.</p>
+                        <button class="btn-buy">Ver más</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="img-wrapper">
+                        <img src="img/cucei.png" alt="Familiares" class="jump-animation">
+                    </div>
+                    <div class="card-body">
+                        <h3>Juegos Familiares</h3>
+                        <p>Momentos inolvidables para todas las edades con reglas sencillas.</p>
+                        <button class="btn-buy">Ver más</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="img-wrapper">
+                        <img src="img/cucei.png" alt="Coleccionables" class="jump-animation">
+                    </div>
+                    <div class="card-body">
+                        <h3>Novedades Blue</h3>
+                        <p>Ediciones especiales y expansiones que no pueden faltar en tu colección.</p>
+                        <button class="btn-buy">Ver más</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="semana" class="special-section">
+            <div class="reveal-container">
+                <h2>¿Buscas algo nuevo?</h2>
+                <p>Descubre el juego recomendado de la semana con un toque de suerte.</p>
+                <button id="reveal-btn" class="btn-reveal">REVELAR JUEGO</button>
+
+                <div id="game-reveal-box" class="reveal-content">
+                    <img src="img/cucei.png" alt="Juego de la semana" class="reveal-img jump-animation">
+                    <div class="reveal-text">
+                        <h3>¡Azul: Edición Lusit!</h3>
+                        <p>Un juego de colocación de azulejos que encaja perfectamente con nuestro estilo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Lusit Games - Pasión por los Juegos de Mesa.</p>
+    </footer>
+
+</body>
+</html>
